@@ -1,0 +1,99 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NEXUS Browser</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="browser">
+
+<header class="header">
+    <div class="logo">NEXUS<span>.</span></div>
+    <div class="header-actions">
+        <button id="themeBtn">◐</button>
+        <button id="homeBtn">⌂</button>
+    </div>
+</header>
+
+<div class="tabbar">
+    <div id="tabs"></div>
+    <button id="newTab">＋</button>
+</div>
+
+<div class="toolbar">
+    <button id="back">←</button>
+    <button id="forward">→</button>
+    <button id="reload">↻</button>
+
+    <form id="addressForm">
+        <input id="address" placeholder="Search Google or enter a URL">
+        <button type="submit">GO</button>
+    </form>
+
+    <button id="bookmark">☆</button>
+    <button id="history">◷</button>
+</div>
+
+<main id="content">
+
+<section id="homepage">
+    <div class="hero">
+        <div class="hero-logo">N</div>
+        <h1>Explore the internet.</h1>
+        <p>Your world. Your web. Your NEXUS.</p>
+
+        <form id="searchForm">
+            <input id="searchInput"
+            placeholder="Search Google or enter a website">
+            <button type="submit">Search</button>
+        </form>
+
+        <div class="shortcuts">
+            <button data-url="https://www.wikipedia.org">Wikipedia</button>
+            <button data-url="https://www.mozilla.org">Mozilla</button>
+            <button data-url="https://www.nasa.gov">NASA</button>
+            <button data-url="https://www.archive.org">Archive</button>
+        </div>
+
+        <p class="disclaimer">
+        NEXUS displays websites that permit embedding.
+        Some websites block embedded viewing for security reasons.
+        </p>
+    </div>
+</section>
+
+<section id="browserView" hidden>
+    <iframe id="website"
+        title="NEXUS website viewer"
+        sandbox="allow-scripts allow-forms allow-same-origin"
+        referrerpolicy="strict-origin-when-cross-origin">
+    </iframe>
+    <div id="warning">
+        This website may block embedded viewing.
+        <p>You can try opening it directly in this Chrome tab.</p>
+        <button id="directOpen">Open in this tab</button>
+    </div>
+</section>
+
+<section id="panel" hidden>
+    <h2 id="panelTitle">Bookmarks</h2>
+    <button id="closePanel">Close</button>
+    <div id="panelItems"></div>
+</section>
+
+</main>
+
+<footer>
+    <span>● NEXUS READY</span>
+    <span id="status">Ready</span>
+</footer>
+
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
